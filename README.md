@@ -13,7 +13,7 @@ A smart group photo-sharing Android app that automatically detects friends' face
 
 <br/>
 
-**[⬇️ Download Latest APK (v1.0)](https://github.com/<username>/snapshare-releases/releases/latest)** &nbsp;•&nbsp; **[🌐 Official Website](#)**
+**[⬇️ Download Latest APK (v1.0)](https://github.com/Pareshprajapati-777/snapshare-releases/releases/download/V1.0/Snapshare-v1.0.apk)** &nbsp;•&nbsp; **[🌐 Official Website](#)**
 
 </div>
 
